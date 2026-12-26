@@ -1,0 +1,5 @@
+distance_category,total_trips,avg_distance_km,avg_fare_usd,fare_revenue_usd,avg_fare_per_km
+1. Short: < 2 km,287,1.29,7.81,2241.90,6.69
+2. Medium: 2-5 km,341,3.14,13.73,4680.80,4.47
+3. Long: 5-10 km,70,6.70,23.36,1635.10,3.52
+4. Very long: >= 10 km,100,20.18,52.00,5199.50,2.62

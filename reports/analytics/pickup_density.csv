@@ -1,0 +1,11 @@
+zone_id,zone_name,borough,total_pickups,area_km2,pickups_per_km2
+162,Midtown East,Manhattan,42,0.449,93.52
+186,Penn Station/Madison Sq West,Manhattan,23,0.348,66.15
+161,Midtown Center,Manhattan,41,0.674,60.80
+163,Midtown North,Manhattan,22,0.383,57.43
+170,Murray Hill,Manhattan,36,0.697,51.65
+230,Times Sq/Theatre District,Manhattan,27,0.526,51.33
+237,Upper East Side South,Manhattan,43,0.900,47.78
+142,Lincoln Square East,Manhattan,33,0.709,46.53
+236,Upper East Side North,Manhattan,44,0.964,45.63
+164,Midtown South,Manhattan,23,0.522,44.08

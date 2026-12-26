@@ -1,0 +1,5 @@
+database,mode,matching_trips,avg_time_ms,median_time_ms,min_time_ms,max_time_ms
+PostGIS,Without index,41,3.347,3.3261,2.8057,3.8902
+PostGIS,With index,41,2.9586,2.8683,2.5096,4.0153
+MongoDB,Without index,41,4.8357,4.7951,4.391,5.2512
+MongoDB,With index,41,5.06,4.3568,3.7267,9.8813

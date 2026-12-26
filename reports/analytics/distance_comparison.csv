@@ -1,0 +1,3 @@
+route_type,total_trips,avg_recorded_distance_km,avg_straight_line_km,avg_distance_difference_km
+Different zones,758,5.12,3.89,1.23
+Same zone,40,1.11,0.00,1.11

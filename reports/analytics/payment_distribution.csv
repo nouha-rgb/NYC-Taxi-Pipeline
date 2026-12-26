@@ -1,0 +1,5 @@
+payment_type,total_trips,percentage,fare_revenue_usd,avg_fare_usd
+card,679,85.09,11247.10,16.56
+cash,106,13.28,2127.00,20.07
+dispute,9,1.13,212.50,23.61
+no_charge,4,0.50,170.70,42.68

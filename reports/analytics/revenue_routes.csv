@@ -1,0 +1,11 @@
+pickup_zone,dropoff_zone,total_trips,fare_revenue_usd,avg_fare_usd
+JFK Airport,Times Sq/Theatre District,2,157.00,78.50
+JFK Airport,Midtown South,2,140.00,70.00
+JFK Airport,Union Sq,2,140.00,70.00
+Midtown Center,Newark Airport,1,133.90,133.90
+Murray Hill,Newark Airport,1,132.50,132.50
+LaGuardia Airport,Midtown East,3,116.10,38.70
+Times Sq/Theatre District,Newark Airport,1,114.70,114.70
+LaGuardia Airport,Midtown North,2,86.50,43.25
+JFK Airport,Woodlawn/Wakefield,1,82.80,82.80
+LaGuardia Airport,Times Sq/Theatre District,2,81.60,40.80

@@ -1,0 +1,5 @@
+borough,total_trips,total_passengers,fare_revenue_usd,avg_fare_usd
+Manhattan,724,940,10271.40,14.19
+Queens,64,94,3256.90,50.89
+Brooklyn,8,9,174.00,21.75
+Bronx,2,2,55.00,27.50

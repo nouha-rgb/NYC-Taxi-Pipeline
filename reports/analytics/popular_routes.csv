@@ -1,0 +1,11 @@
+pickup_zone,dropoff_zone,total_trips,avg_distance_km,avg_duration_minutes,avg_fare_usd
+Upper East Side South,Upper East Side North,7,1.69,7.36,8.90
+Upper East Side South,Upper East Side South,7,1.08,5.51,7.30
+Upper East Side North,Upper East Side North,6,1.88,9.14,10.12
+Upper West Side North,Lincoln Square East,6,2.17,7.90,9.30
+Lincoln Square East,Midtown North,5,1.41,6.63,7.62
+Lincoln Square East,Upper East Side South,5,2.34,9.51,10.98
+Murray Hill,East Chelsea,5,2.44,14.37,13.08
+Upper East Side North,Upper East Side South,5,1.64,7.43,8.88
+Clinton East,Lincoln Square East,4,1.79,6.96,8.78
+Midtown East,Midtown North,4,1.52,10.89,10.53

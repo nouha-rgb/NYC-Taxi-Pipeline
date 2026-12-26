@@ -1,0 +1,10 @@
+metric,value
+raw_messages,1001
+clean_messages,799
+processed_messages,799
+rejected_messages,202
+acceptance_rate,79.82
+rejection_rate,20.18
+enrichment_rate,100.0
+raw_consistency,True
+processed_consistency,True

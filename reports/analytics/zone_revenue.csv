@@ -1,0 +1,11 @@
+zone_id,zone_name,borough,total_trips,fare_revenue_usd,avg_fare_usd
+132,JFK Airport,Queens,38,2321.10,61.08
+138,LaGuardia Airport,Queens,22,782.10,35.55
+161,Midtown Center,Manhattan,41,752.30,18.35
+170,Murray Hill,Manhattan,36,640.70,17.80
+162,Midtown East,Manhattan,42,571.70,13.61
+236,Upper East Side North,Manhattan,44,540.10,12.28
+230,Times Sq/Theatre District,Manhattan,27,504.00,18.67
+237,Upper East Side South,Manhattan,43,495.60,11.53
+68,East Chelsea,Manhattan,26,375.50,14.44
+164,Midtown South,Manhattan,23,358.60,15.59

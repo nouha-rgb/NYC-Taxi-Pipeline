@@ -1,0 +1,3 @@
+database,measured_trips,min_latency_ms,avg_latency_ms,median_latency_ms,p95_latency_ms,max_latency_ms
+PostGIS,798,12374.82,18523.22,18560.42,26184.05,26735.56
+MongoDB,798,12076.0,17697.58,17533.0,24907.25,25524.0
